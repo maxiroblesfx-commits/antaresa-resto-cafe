@@ -81,7 +81,6 @@ def main() -> None:
         'id="club"',
         'id="eventos"',
         'id="qr-mesa"',
-        'id="opiniones"',
         'id="reservas"',
         'id="detailModal"',
         'id="checkoutWhatsApp"',
